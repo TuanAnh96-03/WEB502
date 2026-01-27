@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro Max",
+      "price": 34990000,
+      "rating": 4.9,
+      "quantity": 5,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569",
+      "description": "iPhone 15 Pro Max với chip A17 Pro mạnh mẽ"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S24 ",
+      "price": 33990000,
+      "rating": 4.8,
+      "quantity": 8,
+      "image": "https://images.unsplash.com/photo-1705778823726-22e03b8c6d37",
+      "description": "Galaxy S24 Ultra màn hình lớn, camera AI"
+    },
+    {
+      "id": 3,
+      "name": "MacBook Pro M3",
+      "price": 45990000,
+      "rating": 4.9,
+      "quantity": 3,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "description": "MacBook Pro M3 hiệu năng cao cho lập trình"
+    },
+    {
+      "id": 4,
+      "name": "Dell XPS 15",
+      "price": 38990000,
+      "rating": 4.7,
+      "quantity": 6,
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "description": "Laptop Dell XPS 15 thiết kế cao cấp"
+    },
+    {
+      "id": 5,
+      "name": "Asus ROG Strix G16",
+      "price": 32990000,
+      "rating": 4.6,
+      "quantity": 4,
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302",
+      "description": "Laptop gaming hiệu năng cao"
+    },
+    {
+      "id": 6,
+      "name": "iPad Pro M2",
+      "price": 28990000,
+      "rating": 4.8,
+      "quantity": 10,
+      "image": "https://images.unsplash.com/photo-1542751110-97427bbecf20",
+      "description": "iPad Pro M2 mỏng nhẹ, mạnh mẽ"
+    },
+    {
+      "id": 7,
+      "name": "Apple Watch Ultra 2",
+      "price": 22990000,
+      "rating": 4.7,
+      "quantity": 2,
+      "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b",
+      "description": "Apple Watch Ultra dành cho thể thao"
+    },
+    {
+      "id": 8,
+      "name": "Sony WH-1000XM5",
+      "price": 9990000,
+      "rating": 4.8,
+      "quantity": 12,
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552262c67",
+      "description": "Tai nghe chống ồn cao cấp Sony"
+    }
+  ]
+}
